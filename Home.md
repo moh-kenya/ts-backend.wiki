@@ -8,8 +8,8 @@ The Kenya National Health  Terminologies Service  is a vital component of Kenya'
 # Purpose
 The primary purpose of this repository is to provide a digital representation of Kenya's National Health Data Dictionary, which serves as a foundation for harmonizing health data collection, storage, and reporting processes across the country's healthcare ecosystem.
 
-# Features
-## Standardized Terminology: The National Health Data Dictionary offers a standardized set of terminologies and data elements for defining health indicators, services, and interventions.
+## Features
+# Standardized Terminology: The National Health Data Dictionary offers a standardized set of terminologies and data elements for defining health indicators, services, and interventions.
 
 ## Interoperability: By adhering to common data standards, the dictionary promotes interoperability among different health information systems, facilitating seamless data exchange and integration.
 
