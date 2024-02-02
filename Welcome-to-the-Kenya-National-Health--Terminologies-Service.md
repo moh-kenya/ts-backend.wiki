@@ -1,4 +1,4 @@
-Welcome to the Kenya National Health  Terminologies Service
+
 
 This repository serves as a comprehensive resource for understanding and utilizing the data standards and terminology used within Kenya's Ministry of Health (MOH) healthcare systems.
 
