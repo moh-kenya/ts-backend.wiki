@@ -8,14 +8,14 @@ The Kenya National Health  Terminologies Service  is a vital component of Kenya'
 # Purpose
 The primary purpose of this repository is to provide a digital representation of Kenya's National Health Data Dictionary, which serves as a foundation for harmonizing health data collection, storage, and reporting processes across the country's healthcare ecosystem.
 
-## Features
-# Standardized Terminology: The National Health Data Dictionary offers a standardized set of terminologies and data elements for defining health indicators, services, and interventions.
+# Features
+Standardized Terminology: The National Health Data Dictionary offers a standardized set of terminologies and data elements for defining health indicators, services, and interventions.
 
-## Interoperability: By adhering to common data standards, the dictionary promotes interoperability among different health information systems, facilitating seamless data exchange and integration.
+Interoperability: By adhering to common data standards, the dictionary promotes interoperability among different health information systems, facilitating seamless data exchange and integration.
 
-## Data Governance: It establishes guidelines and best practices for data governance, ensuring data quality, consistency, and security in health information management.
+Data Governance: It establishes guidelines and best practices for data governance, ensuring data quality, consistency, and security in health information management.
 
-## Adaptability: The dictionary is designed to be adaptable to evolving healthcare needs and technological advancements, accommodating changes and updates as necessary.
+Adaptability: The dictionary is designed to be adaptable to evolving healthcare needs and technological advancements, accommodating changes and updates as necessary.
 
 # Repository Structure
 This repository serves as a central repository for the National Health Data Dictionary, housing documentation, schemas, and related resources necessary for understanding and implementing the data standards defined by Kenya's Ministry of Health.
